@@ -6,7 +6,7 @@
 
 #include "questio/store/file_lock.h"
 #include "questio/store/ram_directory.h"
-#include "questio/store/output_stream.h"
+
 
 using namespace questio::store;
 

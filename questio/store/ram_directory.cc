@@ -5,7 +5,6 @@
  */
 
 
-#include "questio/store/ram_output_stream.h"
 #include "questio/store/file_lock.h"
 #include "questio/store/ram_directory.h"
 #include "questio/util/functions.h"
