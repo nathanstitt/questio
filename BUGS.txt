@@ -1,0 +1,15 @@
+
+
+Numerous initilization order errors.
+
+printf with integer format specification and long integer arguments -- change to %li
+
+
+FSDirectory::list makes no sense to me.  It appears to be only listing directories not files as it should????
+
+mutex implementation in stdHeader.h is very naive.  
+	while ( x.locked != 0 );x.locked = 1 
+is NOT atomic!
+
+
+in QueryParserTests the query must have prepare called on it before further manipulation.

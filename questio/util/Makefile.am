@@ -1,0 +1,13 @@
+## util directory
+
+h_sources = functions.h
+cc_sources = functions.cc
+
+#Install the headers in a versioned directory - e.g. examplelib-1.0:
+library_includedir=$(includedir)/$(GENERIC_LIBRARY_NAME)-$(GENERIC_API_VERSION)/$(GENERIC_LIBRARY_NAME)/util
+library_include_HEADERS = $(h_sources)
+
+INCLUDES = -I$(top_srcdir)
+
+noinst_LTLIBRARIES= libutil.la
+libutil_la_SOURCES= $(h_sources) $(cc_sources)
